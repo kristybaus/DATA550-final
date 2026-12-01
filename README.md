@@ -21,12 +21,7 @@ Data are from the CDC National Immunization Survey-Teen (NIS-Teen).
 
 1. Download or clone this repository.
 2. Open the project directory in RStudio.
-3. Install the required R packages:
-
-   ```r
-   install.packages(c("tidyverse", "gt", "rmarkdown", "here"))
-   ```
-
+3. Restore the required R package environment by running `make install` in the Terminal.
 4. Run `make` in the Terminal.
 
 Alternatively, open `report.Rmd` in RStudio and click Knit.
