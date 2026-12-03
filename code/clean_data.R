@@ -1,6 +1,5 @@
-library(tidyverse)
-library(gtsummary)
-library(gt)
+library(dplyr)
+library(readr)
 library(here)
 
 vaccination <- read_csv("https://data.cdc.gov/api/v3/views/ee48-w5t6/export.csv?accessType=DOWNLOAD"
